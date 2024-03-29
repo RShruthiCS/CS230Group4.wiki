@@ -7,6 +7,7 @@ Key Questions:
 3. What are some of the things gamers look for in a game?
 
 OKRs:
-1. Make our company go viral.
+  Our first objective is to enhance our user engagement. Our aim is to achieve a 15% increase in average session duration through improved gameplay mechanics and features. To track our progress, we measure the average amount of time users spend playing the game per session. One ethical issue that will arise is the negative impacts on the user’s wellbeing such as addiction or excessive screen time. To resolve such issues, we could implement some gaming features such as reminders for break, time limits and parental controls. 
+
 2. Do surveys (make sure it varies from age to age and it has diversity).
 3. Make sure that gamers privacy is safe.
