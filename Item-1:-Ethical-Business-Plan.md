@@ -9,5 +9,5 @@ Key Questions:
 OKRs:
   Our first objective is to enhance our user engagement. Our aim is to achieve a 15% increase in average session duration through improved gameplay mechanics and features. To track our progress, we measure the average amount of time users spend playing the game per session. One ethical issue that will arise is the negative impacts on the user’s wellbeing such as addiction or excessive screen time. To resolve such issues, we could implement some gaming features such as reminders for break, time limits and parental controls. 
 
-2. Do surveys (make sure it varies from age to age and it has diversity).
+ Our next objective is to expand user base. We plan to increase social media followers by 25% across all platforms to boost brand awareness. To achieve that, we shall track the total number of followers across various social media platforms. The ethical issue would be targeting vulnerable populations or engaging in deceptive marketing practices. To prevent such practices we would make sure our marketing efforts are transparent and ethical, and prioritize informed consent in all user acquisition strategies.
 3. Make sure that gamers privacy is safe.
