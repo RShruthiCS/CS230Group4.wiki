@@ -1,5 +1,5 @@
 Lumina Game Zone
-Our goal is to create games for all ages. We want to make games that are easy to understand and also a little challenging for gamers who like adventure games. We decided on this topic because we like to play games. Our purpose is to make sure that nobody thinks that this game is too hard or too easy. We want to make every gamer who plays our game is happy and satisfied. We value customers inputs, opinions and their feelings. 
+Our goal is to create games for all ages. We want to make games that are easy to understand and also a little challenging for gamers who like adventure games. We decided on this topic because we like to play games. Our purpose is to make sure that nobody thinks that this game is too hard or too easy. We want to make every gamer who plays our game is happy and satisfied. We value customers inputs, opinions and their feelings. Our mission is to create a gaming space where everyone feels comfortable and safe. This space will have all the resources gamers need when they are frustrated. We also plan to add reward for gamers that can be earned by using this space and logging in daily.
 
 Key Questions:
 1. What type of game can we make that will get the gamers involved?
