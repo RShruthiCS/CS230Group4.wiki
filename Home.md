@@ -1,1 +1,9 @@
-Welcome to the CS230Group4 wiki!
+Welcome to the CS230 Group4 wiki!
+
+By:
+
+Palak Gupta
+ 
+Shruthi Raghavan
+ 
+Manisha Chintakindi
